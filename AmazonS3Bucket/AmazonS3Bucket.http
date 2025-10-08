@@ -1,0 +1,6 @@
+@AmazonS3Bucket_HostAddress = http://localhost:5288
+
+GET {{AmazonS3Bucket_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
